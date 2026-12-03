@@ -1,0 +1,21 @@
+Package: walkathon
+Title: Walktober Step Challenge Data
+Version: 0.1.0
+Authors@R: 
+    person("Kate", "Saunders", email = "kate.saunders@monash.edu", role = c("aut", "cre"))
+Description: Daily step counts from the Walktober Challenges,
+    with a lookup table for participant position and a function to combine
+    step files.
+License: CC BY 4.0
+Encoding: UTF-8
+LazyData: true
+Depends: 
+    R (>= 4.1.0)
+Roxygen: list(markdown = TRUE)
+Imports: 
+    dplyr,
+    readr,
+    stringr,
+    tidyr,
+    utils
+Config/roxygen2/version: 8.0.0
